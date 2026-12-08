@@ -51,6 +51,7 @@ Keep Coding! 🎯
 | [0560-subarray-sum-equals-k](https://github.com/vishalrana45/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/vishalrana45/DSA/tree/master/0621-task-scheduler) |
 | [0654-maximum-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0654-maximum-binary-tree) |
+| [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/vishalrana45/DSA/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/vishalrana45/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/vishalrana45/DSA/tree/master/0724-find-pivot-index) |
@@ -156,6 +157,7 @@ Keep Coding! 🎯
 | [0560-subarray-sum-equals-k](https://github.com/vishalrana45/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/vishalrana45/DSA/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vishalrana45/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/vishalrana45/DSA/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/vishalrana45/DSA/tree/master/0767-reorganize-string) |
 | [0904-fruit-into-baskets](https://github.com/vishalrana45/DSA/tree/master/0904-fruit-into-baskets) |
@@ -413,6 +415,7 @@ Keep Coding! 🎯
 | [0637-average-of-levels-in-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vishalrana45/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0654-maximum-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0654-maximum-binary-tree) |
+| [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0700-search-in-a-binary-search-tree](https://github.com/vishalrana45/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/vishalrana45/DSA/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/vishalrana45/DSA/tree/master/0938-range-sum-of-bst) |
@@ -471,6 +474,7 @@ Keep Coding! 🎯
 | [0617-merge-two-binary-trees](https://github.com/vishalrana45/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vishalrana45/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0897-increasing-order-search-tree](https://github.com/vishalrana45/DSA/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/vishalrana45/DSA/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/vishalrana45/DSA/tree/master/0951-flip-equivalent-binary-trees) |
@@ -576,6 +580,7 @@ Keep Coding! 🎯
 | [0617-merge-two-binary-trees](https://github.com/vishalrana45/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vishalrana45/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0965-univalued-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/vishalrana45/DSA/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
