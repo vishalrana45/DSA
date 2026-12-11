@@ -39,6 +39,7 @@ Keep Coding! 🎯
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vishalrana45/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/vishalrana45/DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vishalrana45/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/vishalrana45/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vishalrana45/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/vishalrana45/DSA/tree/master/0240-search-a-2d-matrix-ii) |
@@ -311,6 +312,7 @@ Keep Coding! 🎯
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/vishalrana45/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vishalrana45/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Heap (Priority Queue)
@@ -453,6 +455,7 @@ Keep Coding! 🎯
 | [0144-binary-tree-preorder-traversal](https://github.com/vishalrana45/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vishalrana45/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/vishalrana45/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/vishalrana45/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vishalrana45/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -575,6 +578,7 @@ Keep Coding! 🎯
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vishalrana45/DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishalrana45/DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/vishalrana45/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/vishalrana45/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/vishalrana45/DSA/tree/master/0429-n-ary-tree-level-order-traversal) |
@@ -656,4 +660,8 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0654-maximum-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
