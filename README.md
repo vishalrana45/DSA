@@ -473,6 +473,7 @@ Keep Coding! 🎯
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vishalrana45/DSA/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0538-convert-bst-to-greater-tree](https://github.com/vishalrana45/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/vishalrana45/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0563-binary-tree-tilt](https://github.com/vishalrana45/DSA/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/vishalrana45/DSA/tree/master/0572-subtree-of-another-tree) |
@@ -588,6 +589,7 @@ Keep Coding! 🎯
 | [0513-find-bottom-left-tree-value](https://github.com/vishalrana45/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/vishalrana45/DSA/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vishalrana45/DSA/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/vishalrana45/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/vishalrana45/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -667,4 +669,9 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
