@@ -6,7 +6,7 @@ class Solution:
         for u, v, w in times:
             adj[u].append((v, w))
 
-        time = [float('inf')] * (n + 1)#nodes numbered from 1 to n
+        time = [float('inf')] * (n + 1) #nodes numbered from 1 to n
         time[k] = 0
         
         min_heap = []
