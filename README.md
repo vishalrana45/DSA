@@ -69,6 +69,7 @@ Keep Coding! 🎯
 | [1004-max-consecutive-ones-iii](https://github.com/vishalrana45/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/vishalrana45/DSA/tree/master/1046-last-stone-weight) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vishalrana45/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vishalrana45/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Two Pointers
 |  |
@@ -107,6 +108,7 @@ Keep Coding! 🎯
 | [0852-peak-index-in-a-mountain-array](https://github.com/vishalrana45/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/vishalrana45/DSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/vishalrana45/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Linked List
 |  |
 | ------- |
@@ -319,6 +321,7 @@ Keep Coding! 🎯
 | [0240-search-a-2d-matrix-ii](https://github.com/vishalrana45/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vishalrana45/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0994-rotting-oranges](https://github.com/vishalrana45/DSA/tree/master/0994-rotting-oranges) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -331,6 +334,7 @@ Keep Coding! 🎯
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/vishalrana45/DSA/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/vishalrana45/DSA/tree/master/1046-last-stone-weight) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
 |  |
 | ------- |
@@ -500,6 +504,7 @@ Keep Coding! 🎯
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/vishalrana45/DSA/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/vishalrana45/DSA/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1382-balance-a-binary-search-tree](https://github.com/vishalrana45/DSA/tree/master/1382-balance-a-binary-search-tree) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/vishalrana45/DSA/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/vishalrana45/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
@@ -610,6 +615,7 @@ Keep Coding! 🎯
 | [0994-rotting-oranges](https://github.com/vishalrana45/DSA/tree/master/0994-rotting-oranges) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/vishalrana45/DSA/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1609-even-odd-tree](https://github.com/vishalrana45/DSA/tree/master/1609-even-odd-tree) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/vishalrana45/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## String Matching
 |  |
@@ -681,6 +687,7 @@ Keep Coding! 🎯
 | [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -703,4 +710,5 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
+| [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
