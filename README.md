@@ -58,6 +58,7 @@ Keep Coding! 🎯
 | [0704-binary-search](https://github.com/vishalrana45/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/vishalrana45/DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/vishalrana45/DSA/tree/master/0739-daily-temperatures) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vishalrana45/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/vishalrana45/DSA/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/vishalrana45/DSA/tree/master/0904-fruit-into-baskets) |
@@ -105,6 +106,7 @@ Keep Coding! 🎯
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vishalrana45/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/vishalrana45/DSA/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0704-binary-search](https://github.com/vishalrana45/DSA/tree/master/0704-binary-search) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vishalrana45/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/vishalrana45/DSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/vishalrana45/DSA/tree/master/1004-max-consecutive-ones-iii) |
@@ -320,6 +322,7 @@ Keep Coding! 🎯
 | [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/vishalrana45/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vishalrana45/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/vishalrana45/DSA/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
@@ -333,6 +336,7 @@ Keep Coding! 🎯
 | [0692-top-k-frequent-words](https://github.com/vishalrana45/DSA/tree/master/0692-top-k-frequent-words) |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/vishalrana45/DSA/tree/master/0767-reorganize-string) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [1046-last-stone-weight](https://github.com/vishalrana45/DSA/tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
@@ -492,6 +496,7 @@ Keep Coding! 🎯
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vishalrana45/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/vishalrana45/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
 | [0872-leaf-similar-trees](https://github.com/vishalrana45/DSA/tree/master/0872-leaf-similar-trees) |
@@ -608,6 +613,7 @@ Keep Coding! 🎯
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vishalrana45/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0690-employee-importance](https://github.com/vishalrana45/DSA/tree/master/0690-employee-importance) |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/vishalrana45/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -686,6 +692,7 @@ Keep Coding! 🎯
 | [0130-surrounded-regions](https://github.com/vishalrana45/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
 | [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
@@ -710,5 +717,10 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
