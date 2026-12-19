@@ -245,6 +245,7 @@ Keep Coding! 🎯
 | [0152-maximum-product-subarray](https://github.com/vishalrana45/DSA/tree/master/0152-maximum-product-subarray) |
 | [0337-house-robber-iii](https://github.com/vishalrana45/DSA/tree/master/0337-house-robber-iii) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vishalrana45/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vishalrana45/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vishalrana45/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -337,6 +338,7 @@ Keep Coding! 🎯
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/vishalrana45/DSA/tree/master/0767-reorganize-string) |
 | [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1046-last-stone-weight](https://github.com/vishalrana45/DSA/tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/vishalrana45/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
@@ -499,6 +501,7 @@ Keep Coding! 🎯
 | [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/vishalrana45/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0872-leaf-similar-trees](https://github.com/vishalrana45/DSA/tree/master/0872-leaf-similar-trees) |
 | [0897-increasing-order-search-tree](https://github.com/vishalrana45/DSA/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/vishalrana45/DSA/tree/master/0938-range-sum-of-bst) |
@@ -616,6 +619,7 @@ Keep Coding! 🎯
 | [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/vishalrana45/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/vishalrana45/DSA/tree/master/0994-rotting-oranges) |
@@ -701,6 +705,7 @@ Keep Coding! 🎯
 | [0547-number-of-provinces](https://github.com/vishalrana45/DSA/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/vishalrana45/DSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -713,6 +718,7 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vishalrana45/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
