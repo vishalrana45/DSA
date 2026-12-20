@@ -151,6 +151,7 @@ Keep Coding! 🎯
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vishalrana45/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vishalrana45/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vishalrana45/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/vishalrana45/DSA/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/vishalrana45/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vishalrana45/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/vishalrana45/DSA/tree/master/0202-happy-number) |
@@ -206,6 +207,7 @@ Keep Coding! 🎯
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vishalrana45/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/vishalrana45/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/vishalrana45/DSA/tree/master/0022-generate-parentheses) |
+| [0127-word-ladder](https://github.com/vishalrana45/DSA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/vishalrana45/DSA/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/vishalrana45/DSA/tree/master/0257-binary-tree-paths) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
@@ -599,6 +601,7 @@ Keep Coding! 🎯
 | [0112-path-sum](https://github.com/vishalrana45/DSA/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vishalrana45/DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishalrana45/DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/vishalrana45/DSA/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/vishalrana45/DSA/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/vishalrana45/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/vishalrana45/DSA/tree/master/0200-number-of-islands) |
@@ -729,4 +732,8 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/vishalrana45/DSA/tree/master/0778-swim-in-rising-water) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/vishalrana45/DSA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
