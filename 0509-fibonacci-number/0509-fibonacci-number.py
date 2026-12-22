@@ -1,8 +1,12 @@
 class Solution:
-    def fib(self, n: int) -> int: #prev two sum
-        if n <= 1: #base case
+    def fib(self, n: int) -> int:
+        dp = {}
+
+        if n <= 1:
             return n
         
-        return self.fib(n-1) + self.fib(n-2) #recursive case
-
+        if n in dp:
+            return dp[n]
         
+        dp[n] = self.fib(n-1) + self.fib(n-2)
+        return dp[n]
