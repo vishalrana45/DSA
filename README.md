@@ -197,6 +197,7 @@ Keep Coding! 🎯
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/vishalrana45/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/vishalrana45/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/vishalrana45/DSA/tree/master/0338-counting-bits) |
 ## Sliding Window
 |  |
 | ------- |
@@ -255,6 +256,7 @@ Keep Coding! 🎯
 | [0152-maximum-product-subarray](https://github.com/vishalrana45/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/vishalrana45/DSA/tree/master/0198-house-robber) |
 | [0337-house-robber-iii](https://github.com/vishalrana45/DSA/tree/master/0337-house-robber-iii) |
+| [0338-counting-bits](https://github.com/vishalrana45/DSA/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vishalrana45/DSA/tree/master/0918-maximum-sum-circular-subarray) |
