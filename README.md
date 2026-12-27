@@ -192,6 +192,7 @@ Keep Coding! 🎯
 | [0202-happy-number](https://github.com/vishalrana45/DSA/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/vishalrana45/DSA/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [1025-divisor-game](https://github.com/vishalrana45/DSA/tree/master/1025-divisor-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -260,6 +261,7 @@ Keep Coding! 🎯
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vishalrana45/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vishalrana45/DSA/tree/master/0918-maximum-sum-circular-subarray) |
+| [1025-divisor-game](https://github.com/vishalrana45/DSA/tree/master/1025-divisor-game) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vishalrana45/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vishalrana45/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Queue
@@ -759,4 +761,16 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/vishalrana45/DSA/tree/master/0797-all-paths-from-source-to-target) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/vishalrana45/DSA/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/vishalrana45/DSA/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/vishalrana45/DSA/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
