@@ -26,6 +26,7 @@ Keep Coding! 🎯
 | [0033-search-in-rotated-sorted-array](https://github.com/vishalrana45/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vishalrana45/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/vishalrana45/DSA/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/vishalrana45/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/vishalrana45/DSA/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/vishalrana45/DSA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/vishalrana45/DSA/tree/master/0056-merge-intervals) |
@@ -82,6 +83,7 @@ Keep Coding! 🎯
 | [0015-3sum](https://github.com/vishalrana45/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vishalrana45/DSA/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vishalrana45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/vishalrana45/DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/vishalrana45/DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/vishalrana45/DSA/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vishalrana45/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -248,6 +250,7 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vishalrana45/DSA/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/vishalrana45/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vishalrana45/DSA/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/vishalrana45/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/vishalrana45/DSA/tree/master/0070-climbing-stairs) |
@@ -283,6 +286,7 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vishalrana45/DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/vishalrana45/DSA/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/vishalrana45/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishalrana45/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/vishalrana45/DSA/tree/master/0144-binary-tree-preorder-traversal) |
@@ -300,6 +304,7 @@ Keep Coding! 🎯
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/vishalrana45/DSA/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/vishalrana45/DSA/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/vishalrana45/DSA/tree/master/0739-daily-temperatures) |
