@@ -193,6 +193,7 @@ Keep Coding! 🎯
 | [0070-climbing-stairs](https://github.com/vishalrana45/DSA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/vishalrana45/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/vishalrana45/DSA/tree/master/0202-happy-number) |
+| [0241-different-ways-to-add-parentheses](https://github.com/vishalrana45/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/vishalrana45/DSA/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1025-divisor-game](https://github.com/vishalrana45/DSA/tree/master/1025-divisor-game) |
@@ -219,6 +220,7 @@ Keep Coding! 🎯
 | [0022-generate-parentheses](https://github.com/vishalrana45/DSA/tree/master/0022-generate-parentheses) |
 | [0127-word-ladder](https://github.com/vishalrana45/DSA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/vishalrana45/DSA/tree/master/0131-palindrome-partitioning) |
+| [0241-different-ways-to-add-parentheses](https://github.com/vishalrana45/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0257-binary-tree-paths](https://github.com/vishalrana45/DSA/tree/master/0257-binary-tree-paths) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/vishalrana45/DSA/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0344-reverse-string](https://github.com/vishalrana45/DSA/tree/master/0344-reverse-string) |
@@ -261,6 +263,7 @@ Keep Coding! 🎯
 | [0131-palindrome-partitioning](https://github.com/vishalrana45/DSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/vishalrana45/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/vishalrana45/DSA/tree/master/0198-house-robber) |
+| [0241-different-ways-to-add-parentheses](https://github.com/vishalrana45/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0337-house-robber-iii](https://github.com/vishalrana45/DSA/tree/master/0337-house-robber-iii) |
 | [0338-counting-bits](https://github.com/vishalrana45/DSA/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
@@ -333,6 +336,7 @@ Keep Coding! 🎯
 | [0024-swap-nodes-in-pairs](https://github.com/vishalrana45/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/vishalrana45/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/vishalrana45/DSA/tree/master/0206-reverse-linked-list) |
+| [0241-different-ways-to-add-parentheses](https://github.com/vishalrana45/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
 ## Ternary Search
 |  |
@@ -382,6 +386,7 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/vishalrana45/DSA/tree/master/0070-climbing-stairs) |
+| [0241-different-ways-to-add-parentheses](https://github.com/vishalrana45/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/vishalrana45/DSA/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
@@ -399,6 +404,7 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vishalrana45/DSA/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/vishalrana45/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 ## Tree
 |  |
 | ------- |
