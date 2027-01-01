@@ -192,6 +192,7 @@ Keep Coding! 🎯
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/vishalrana45/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vishalrana45/DSA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/vishalrana45/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/vishalrana45/DSA/tree/master/0202-happy-number) |
@@ -256,6 +257,7 @@ Keep Coding! 🎯
 | [0022-generate-parentheses](https://github.com/vishalrana45/DSA/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/vishalrana45/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vishalrana45/DSA/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/vishalrana45/DSA/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/vishalrana45/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/vishalrana45/DSA/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/vishalrana45/DSA/tree/master/0095-unique-binary-search-trees-ii) |
@@ -794,4 +796,8 @@ Keep Coding! 🎯
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/vishalrana45/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/vishalrana45/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
