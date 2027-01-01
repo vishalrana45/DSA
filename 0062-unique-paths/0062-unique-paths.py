@@ -12,7 +12,7 @@ class Solution:
             if dp[i][j] != 0:
                 return dp[i][j]
             
-            dp[i][j] = fun(i-1, j) + fun(i, j-1)
+            dp[i][j] = fun(i-1, j) + fun(i, j-1) #up + left
             return dp[i][j]
         
         return fun(m-1, n-1)
